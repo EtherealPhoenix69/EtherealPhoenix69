@@ -74,5 +74,6 @@ phoenix = {
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
 [![Instagram](https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/etherealphoenix69/)
+[![Reddit](https://img.shields.io/badge/Reddit-181717?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/EtherealPhoenix69/)
 
 </div>
