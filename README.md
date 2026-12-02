@@ -72,7 +72,7 @@ phoenix = {
 
 **Every model is an approximation. Every iteration is an opportunity to improve it.**
 
-[GitHub / @EtherealPhoenix69](https://github.com/EtherealPhoenix69)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
 [![Instagram](https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/etherealphoenix69/)
 
 </div>
