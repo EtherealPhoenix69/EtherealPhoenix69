@@ -6,6 +6,8 @@
 
 **M.Sc. in Structural Engineering · Scientific Computing · Engineering Software**
 
+<img src="./assets/celestial-badges.svg" alt="Libra and Venus — celestial signature" width="290"/>
+
 [Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
 </div>
@@ -32,7 +34,7 @@ phoenix = {
 
 ### [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
-![Open source](https://img.shields.io/badge/license-MIT-181717?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-181717?style=flat-square)
+![Open source](https://img.shields.io/badge/license-MIT-115E59?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-3730A3?style=flat-square)
 
 Modular BIM and construction-office engineering platform focused on Iranian workflows.
 
@@ -47,7 +49,7 @@ Modular BIM and construction-office engineering platform focused on Iranian work
 
 ### Hysteresis Studio
 
-![Status](https://img.shields.io/badge/status-in_development-181717?style=flat-square)
+![Status](https://img.shields.io/badge/status-in_development-334155?style=flat-square)
 
 Offline-first scientific desktop software for hysteretic model identification, parameter optimization and research reporting.
 
@@ -81,14 +83,14 @@ The research implementations and manuscripts are in preparation. Experimental va
 
 <div align="center">
 
-![MATLAB](https://img.shields.io/badge/MATLAB-181717?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-181717?style=for-the-badge&logo=numpy&logoColor=white)
-![Numba](https://img.shields.io/badge/Numba-181717?style=for-the-badge)
-![Qt](https://img.shields.io/badge/PySide6-181717?style=for-the-badge&logo=qt&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-181717?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-181717?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-1E293B?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=for-the-badge&logo=numpy&logoColor=white)
+![Numba](https://img.shields.io/badge/Numba-1E293B?style=for-the-badge)
+![Qt](https://img.shields.io/badge/PySide6-1E293B?style=for-the-badge&logo=qt&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-1E293B?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-1E293B?style=for-the-badge)
 
 </div>
 
@@ -113,14 +115,14 @@ I'm interested in collaboration on computational mechanics, engineering automati
 
 <div align="center">
 
-`MECHANICS × MATHEMATICS × CODE`
+<img src="./assets/celestial-footer.svg" alt="Mechanics × Mathematics × Code — Libra and Venus" width="100%"/>
 
 **♎︎ Libra · ♀︎ Venus**
 
 **Every model is an approximation. Every iteration is an opportunity to improve it.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
-[![Instagram](https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/etherealphoenix69/)
-[![Reddit](https://img.shields.io/badge/Reddit-181717?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/EtherealPhoenix69/)
+[![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
+[![Instagram](https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/etherealphoenix69/)
+[![Reddit](https://img.shields.io/badge/Reddit-1E293B?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/EtherealPhoenix69/)
 
 </div>
