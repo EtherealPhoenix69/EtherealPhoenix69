@@ -115,6 +115,8 @@ I'm interested in collaboration on computational mechanics, engineering automati
 
 `MECHANICS × MATHEMATICS × CODE`
 
+**♎ Libra · ♀ Venus**
+
 **Every model is an approximation. Every iteration is an opportunity to improve it.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
