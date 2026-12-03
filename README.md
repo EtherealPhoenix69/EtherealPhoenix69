@@ -108,4 +108,6 @@ Collaborations on computational mechanics, engineering automation and reproducib
 
 <img src="./assets/engineering-footer.svg" alt="Mechanics × Mathematics × Code — Ethereal Phoenix" width="100%"/>
 
+[![GitHub](./assets/badge-github.svg)](https://github.com/EtherealPhoenix69) [![Instagram](./assets/badge-instagram.svg)](https://www.instagram.com/etherealphoenix69/) [![Reddit](./assets/badge-reddit.svg)](https://www.reddit.com/user/EtherealPhoenix69/)
+
 </div>
