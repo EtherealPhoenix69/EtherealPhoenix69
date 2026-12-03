@@ -2,11 +2,11 @@
 
 <img src="./assets/0E5B0C7D-AE89-400D-8DAB-42EC8919B3CA.png" alt="Ethereal Phoenix — Scientific Phoenix" width="100%"/>
 
-### From equations to algorithms. From algorithms to engineering tools.
+### Identity unknown. Work in plain sight.
 
-**M.Sc. in Structural Engineering · Scientific Computing · Engineering Software**
+**Structural mechanics · Scientific computing · Engineering software**
 
-<img src="./assets/celestial-badges.svg" alt="Libra and Venus — celestial signature" width="290"/>
+`ALIAS: ETHEREALPHOENIX` · `IDENTITY: UNDISCLOSED`
 
 [Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
@@ -14,14 +14,16 @@
 
 ---
 
-## 01 / About me
+## 01 / The unknown variable
 
-I'm Mohammad Reza, a structural engineer with an M.Sc. from the University of Guilan, working at the intersection of **engineering mechanics, numerical modeling, optimization and software development**.
+Behind the alias is an engineer exploring **engineering mechanics, numerical modeling, optimization and software development**. No biography, no personal identifiers — just the work.
 
-My work connects nonlinear structural dynamics and computational research with practical desktop applications for engineering and construction.
+The focus is on turning nonlinear dynamics and computational research into practical engineering tools.
 
 ```python
 phoenix = {
+    "identity": None,
+    "alias": "EtherealPhoenix",
     "discipline": "Structural engineering",
     "research": ["Hysteresis", "Structural dynamics", "Parameter identification"],
     "development": ["Engineering software", "Scientific computing", "BIM"],
@@ -65,7 +67,7 @@ Currently under private development; public downloads are not yet available.
 
 ### Bouc–Wen hysteresis and parameter identification
 
-My master's research focuses on identifying parameters of nonlinear hysteretic models using optimization methods.
+Research explores parameter identification in nonlinear hysteretic models using optimization methods.
 
 | Research area | Focus |
 | :--- | :--- |
@@ -107,22 +109,18 @@ The research implementations and manuscripts are in preparation. Experimental va
 - Prepare research manuscripts on hysteresis and parameter identification.
 - Build practical computational tools and contribute to open-source engineering.
 
-## 06 / Collaboration
+## 06 / Open channel
 
-I'm interested in collaboration on computational mechanics, engineering automation, scientific software and reproducible research. Explore my public repositories for available code and contribution opportunities.
+Collaborations on computational mechanics, engineering automation and reproducible research are welcome. Use the public repositories to discuss code, report issues or propose improvements.
 
 ---
 
 <div align="center">
 
-<img src="./assets/celestial-footer.svg" alt="Mechanics × Mathematics × Code — Libra and Venus" width="100%"/>
+<img src="./assets/celestial-footer.svg" alt="Mechanics × Mathematics × Code — Ethereal Phoenix" width="100%"/>
 
-**♎︎ Libra · ♀︎ Venus**
-
-**Every model is an approximation. Every iteration is an opportunity to improve it.**
+**The identity is an unknown. The work is the evidence.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-9A3412?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
-[![Instagram](https://img.shields.io/badge/Instagram-9A3412?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/etherealphoenix69/)
-[![Reddit](https://img.shields.io/badge/Reddit-9A3412?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/EtherealPhoenix69/)
 
 </div>
