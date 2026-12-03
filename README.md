@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/phoenix-banner.svg" alt="EtherealPhoenix69 — Structural engineering, computation and research" width="100%"/>
+<img src="./assets/phoenix-banner.svg" alt="EtherealPhoenix — Structural engineering, computation and research" width="100%"/>
 
 ### From equations to algorithms. From algorithms to engineering tools.
 
