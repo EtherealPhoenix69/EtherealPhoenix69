@@ -2,11 +2,7 @@
 
 <img src="./assets/engineering-header.svg" alt="EtherealPhoenix — structural mechanics, computation and research" width="100%"/>
 
-### Identity unknown. Work in plain sight.
-
 **Structural mechanics · Scientific computing · Engineering software**
-
-`ALIAS: ETHEREALPHOENIX` · `IDENTITY: UNDISCLOSED`
 
 [Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
@@ -14,16 +10,14 @@
 
 ---
 
-## 01 / The unknown variable
+## 01 / Overview
 
-Behind the alias is an engineer exploring **engineering mechanics, numerical modeling, optimization and software development**. No biography, no personal identifiers — just the work.
+Exploring **engineering mechanics, numerical modeling, optimization and software development**.
 
 The focus is on turning nonlinear dynamics and computational research into practical engineering tools.
 
 ```python
 phoenix = {
-    "identity": None,
-    "alias": "EtherealPhoenix",
     "discipline": "Structural engineering",
     "research": ["Hysteresis", "Structural dynamics", "Parameter identification"],
     "development": ["Engineering software", "Scientific computing", "BIM"],
@@ -36,7 +30,7 @@ phoenix = {
 
 ### [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
-![Open source](https://img.shields.io/badge/license-MIT-24555E?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-504577?style=flat-square)
+![MIT license](./assets/badge-mit.svg) ![Release candidate](./assets/badge-rc.svg)
 
 Modular BIM and construction-office engineering platform focused on Iranian workflows.
 
@@ -51,7 +45,7 @@ Modular BIM and construction-office engineering platform focused on Iranian work
 
 ### Hysteresis Studio
 
-![Status](https://img.shields.io/badge/status-in_development-6C4162?style=flat-square)
+![In development](./assets/badge-development.svg)
 
 Offline-first scientific desktop software for hysteretic model identification, parameter optimization and research reporting.
 
@@ -85,14 +79,9 @@ The research implementations and manuscripts are in preparation. Experimental va
 
 <div align="center">
 
-![MATLAB](https://img.shields.io/badge/MATLAB-242B42?style=flat-square)
-![Python](https://img.shields.io/badge/Python-242B42?style=flat-square&logo=python&logoColor=86E0E4)
-![NumPy](https://img.shields.io/badge/NumPy-242B42?style=flat-square&logo=numpy&logoColor=86E0E4)
-![Numba](https://img.shields.io/badge/Numba-242B42?style=flat-square)
-![Qt](https://img.shields.io/badge/PySide6-242B42?style=flat-square&logo=qt&logoColor=86E0E4)
-![SQLite](https://img.shields.io/badge/SQLite-242B42?style=flat-square&logo=sqlite&logoColor=86E0E4)
-![Git](https://img.shields.io/badge/Git-242B42?style=flat-square&logo=git&logoColor=86E0E4)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-242B42?style=flat-square)
+![MATLAB](./assets/badge-matlab.svg) ![Python](./assets/badge-python.svg) ![NumPy](./assets/badge-numpy.svg) ![Numba](./assets/badge-numba.svg)
+
+![PySide6](./assets/badge-pyside6.svg) ![SQLite](./assets/badge-sqlite.svg) ![Git](./assets/badge-git.svg) ![AutoCAD](./assets/badge-autocad.svg)
 
 </div>
 
@@ -109,7 +98,7 @@ The research implementations and manuscripts are in preparation. Experimental va
 - Prepare research manuscripts on hysteresis and parameter identification.
 - Build practical computational tools and contribute to open-source engineering.
 
-## 06 / Open channel
+## 06 / Collaboration
 
 Collaborations on computational mechanics, engineering automation and reproducible research are welcome. Use the public repositories to discuss code, report issues or propose improvements.
 
@@ -118,9 +107,5 @@ Collaborations on computational mechanics, engineering automation and reproducib
 <div align="center">
 
 <img src="./assets/engineering-footer.svg" alt="Mechanics × Mathematics × Code — Ethereal Phoenix" width="100%"/>
-
-**The identity is an unknown. The work is the evidence.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-242B42?style=flat-square&logo=github&logoColor=86E0E4)](https://github.com/EtherealPhoenix69)
 
 </div>
