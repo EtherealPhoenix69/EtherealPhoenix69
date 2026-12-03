@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/0E5B0C7D-AE89-400D-8DAB-42EC8919B3CA.png" alt="Ethereal Phoenix — Scientific Phoenix" width="100%"/>
+<img src="./assets/engineering-header.svg" alt="EtherealPhoenix — structural mechanics, computation and research" width="100%"/>
 
 ### Identity unknown. Work in plain sight.
 
@@ -36,7 +36,7 @@ phoenix = {
 
 ### [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
-![Open source](https://img.shields.io/badge/license-MIT-78350F?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-C2410C?style=flat-square)
+![Open source](https://img.shields.io/badge/license-MIT-24555E?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-504577?style=flat-square)
 
 Modular BIM and construction-office engineering platform focused on Iranian workflows.
 
@@ -51,7 +51,7 @@ Modular BIM and construction-office engineering platform focused on Iranian work
 
 ### Hysteresis Studio
 
-![Status](https://img.shields.io/badge/status-in_development-57534E?style=flat-square)
+![Status](https://img.shields.io/badge/status-in_development-6C4162?style=flat-square)
 
 Offline-first scientific desktop software for hysteretic model identification, parameter optimization and research reporting.
 
@@ -85,14 +85,14 @@ The research implementations and manuscripts are in preparation. Experimental va
 
 <div align="center">
 
-![MATLAB](https://img.shields.io/badge/MATLAB-9A3412?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-9A3412?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-9A3412?style=for-the-badge&logo=numpy&logoColor=white)
-![Numba](https://img.shields.io/badge/Numba-9A3412?style=for-the-badge)
-![Qt](https://img.shields.io/badge/PySide6-9A3412?style=for-the-badge&logo=qt&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-9A3412?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-9A3412?style=for-the-badge&logo=git&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-9A3412?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-242B42?style=flat-square)
+![Python](https://img.shields.io/badge/Python-242B42?style=flat-square&logo=python&logoColor=86E0E4)
+![NumPy](https://img.shields.io/badge/NumPy-242B42?style=flat-square&logo=numpy&logoColor=86E0E4)
+![Numba](https://img.shields.io/badge/Numba-242B42?style=flat-square)
+![Qt](https://img.shields.io/badge/PySide6-242B42?style=flat-square&logo=qt&logoColor=86E0E4)
+![SQLite](https://img.shields.io/badge/SQLite-242B42?style=flat-square&logo=sqlite&logoColor=86E0E4)
+![Git](https://img.shields.io/badge/Git-242B42?style=flat-square&logo=git&logoColor=86E0E4)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-242B42?style=flat-square)
 
 </div>
 
@@ -117,10 +117,10 @@ Collaborations on computational mechanics, engineering automation and reproducib
 
 <div align="center">
 
-<img src="./assets/celestial-footer.svg" alt="Mechanics × Mathematics × Code — Ethereal Phoenix" width="100%"/>
+<img src="./assets/engineering-footer.svg" alt="Mechanics × Mathematics × Code — Ethereal Phoenix" width="100%"/>
 
 **The identity is an unknown. The work is the evidence.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-9A3412?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
+[![GitHub](https://img.shields.io/badge/GitHub-242B42?style=flat-square&logo=github&logoColor=86E0E4)](https://github.com/EtherealPhoenix69)
 
 </div>
