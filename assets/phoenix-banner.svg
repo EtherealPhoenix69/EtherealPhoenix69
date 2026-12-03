@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
 <title id="title">EtherealPhoenix — Structural engineering meets code</title>
-<desc id="desc">Dark graphite banner with cyan engineering grid, a stylized phoenix and a structural frame with a hysteresis curve.</desc>
+<desc id="desc">Dark graphite engineering banner with a phoenix, structural frame, hysteresis curve and monochrome Libra and Venus emblems.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#141b30"/></linearGradient>
 <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
@@ -10,12 +10,17 @@
 <rect x="2" y="2" width="996" height="296" rx="17" fill="url(#grid)"/>
 <path d="M32 46V30H48 M952 30h16v16 M32 254v16h16 M952 270h16v-16" fill="none" stroke="#5eead4" stroke-width="2" opacity=".8"/>
 <path d="M48 60H590" stroke="#334155"/>
+<g transform="translate(480 235)" fill="none" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(0 0)"><path d="M1 15H7C1 7 6 1 13 1S25 7 19 15H25M1 20H25"/></g>
+<path d="M37 1V21" stroke="#475569"/>
+<g transform="translate(49 -1)"><circle cx="10" cy="8" r="7"/><path d="M10 15V26M5 21H15"/></g>
+</g>
 <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
 <text x="50" y="48" font-size="12" letter-spacing="3" fill="#5eead4">ENGINEERING / COMPUTATION / RESEARCH</text>
 <text x="48" y="112" font-size="25" fill="#a5b4fc" font-weight="600">HELLO, WORLD. I AM</text>
 <text x="46" y="169" font-size="46" font-weight="700" fill="#f1f5f9">EtherealPhoenix<tspan fill="#5eead4">69</tspan></text>
 <text x="50" y="204" font-size="17" fill="#b8c5d6">Structural engineer. Computational explorer.</text>
-<text x="50" y="252" font-size="13" letter-spacing="1.1" fill="#92a5ba">MODEL THE WORLD. BUILD BETTER TOOLS.</text>
+<text x="50" y="252" font-size="13" letter-spacing="1.1" fill="#92a5ba">MECHANICS × MATHEMATICS × CODE</text>
 </g>
 <g transform="translate(630 28)" fill="none">
 <path d="M165 5C151 40 170 57 190 66C163 58 134 39 114 23C118 68 143 84 164 93C127 87 90 62 57 44C68 96 107 124 146 132L118 145L163 140L180 171L197 140L242 145L214 132C253 124 292 96 303 44C270 62 233 87 196 93C217 84 242 68 246 23C226 39 197 58 190 66C199 46 192 22 165 5Z" fill="url(#accent)" opacity=".93"/>
