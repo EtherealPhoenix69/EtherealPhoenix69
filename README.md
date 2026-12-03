@@ -34,7 +34,7 @@ phoenix = {
 
 ### [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
-![Open source](https://img.shields.io/badge/license-MIT-115E59?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-3730A3?style=flat-square)
+![Open source](https://img.shields.io/badge/license-MIT-78350F?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-C2410C?style=flat-square)
 
 Modular BIM and construction-office engineering platform focused on Iranian workflows.
 
@@ -49,7 +49,7 @@ Modular BIM and construction-office engineering platform focused on Iranian work
 
 ### Hysteresis Studio
 
-![Status](https://img.shields.io/badge/status-in_development-334155?style=flat-square)
+![Status](https://img.shields.io/badge/status-in_development-57534E?style=flat-square)
 
 Offline-first scientific desktop software for hysteretic model identification, parameter optimization and research reporting.
 
@@ -83,14 +83,14 @@ The research implementations and manuscripts are in preparation. Experimental va
 
 <div align="center">
 
-![MATLAB](https://img.shields.io/badge/MATLAB-1E293B?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=for-the-badge&logo=numpy&logoColor=white)
-![Numba](https://img.shields.io/badge/Numba-1E293B?style=for-the-badge)
-![Qt](https://img.shields.io/badge/PySide6-1E293B?style=for-the-badge&logo=qt&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-1E293B?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-1E293B?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-9A3412?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-9A3412?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-9A3412?style=for-the-badge&logo=numpy&logoColor=white)
+![Numba](https://img.shields.io/badge/Numba-9A3412?style=for-the-badge)
+![Qt](https://img.shields.io/badge/PySide6-9A3412?style=for-the-badge&logo=qt&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-9A3412?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-9A3412?style=for-the-badge&logo=git&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-9A3412?style=for-the-badge)
 
 </div>
 
@@ -121,8 +121,8 @@ I'm interested in collaboration on computational mechanics, engineering automati
 
 **Every model is an approximation. Every iteration is an opportunity to improve it.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
-[![Instagram](https://img.shields.io/badge/Instagram-1E293B?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/etherealphoenix69/)
-[![Reddit](https://img.shields.io/badge/Reddit-1E293B?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/EtherealPhoenix69/)
+[![GitHub](https://img.shields.io/badge/GitHub-9A3412?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EtherealPhoenix69)
+[![Instagram](https://img.shields.io/badge/Instagram-9A3412?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/etherealphoenix69/)
+[![Reddit](https://img.shields.io/badge/Reddit-9A3412?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/EtherealPhoenix69/)
 
 </div>
