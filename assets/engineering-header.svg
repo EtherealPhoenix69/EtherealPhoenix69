@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">EtherealPhoenix — structures, computation, research</title>
+<desc id="desc">Minimal dark engineering header with cyan, lavender and rose accents and a schematic truss. No planetary or astrological imagery.</desc>
+<defs>
+<linearGradient id="accent"><stop stop-color="#86E0E4"/><stop offset=".52" stop-color="#A8A4EF"/><stop offset="1" stop-color="#E8A6D4"/></linearGradient>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07090E"/><stop offset="1" stop-color="#10121C"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#8598B2" stroke-opacity=".09" fill="none"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="338" rx="14" fill="url(#bg)" stroke="#303849"/>
+<rect x="730" y="36" width="420" height="268" fill="url(#grid)"/>
+<path d="M45 42H1155" stroke="url(#accent)" stroke-width="2" opacity=".8"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="54" y="88" font-size="13" letter-spacing="3.3" fill="#9BA9C2">STRUCTURAL MECHANICS / COMPUTATION</text>
+<text x="50" y="167" font-size="57" font-weight="600" letter-spacing="-1.7" fill="url(#accent)">EtherealPhoenix</text>
+<text x="54" y="211" font-size="20" fill="#D1D8E5">Structures · Computation · Research</text>
+<path d="M54 243H100" stroke="#86E0E4" stroke-width="2"/>
+<text x="116" y="248" font-size="13" letter-spacing="2.1" fill="#C5B8E5">IDENTITY: UNDISCLOSED</text>
+<text x="54" y="291" font-size="14" fill="#A4AFC3">Work in plain sight.</text>
+</g>
+<g fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M766 205H1102M808 139H1060M766 205L808 139L850 205L892 139L934 205L976 139L1018 205L1060 139L1102 205M850 205V205M934 205V205"/>
+<path d="M766 205L753 226H779ZM1102 205L1089 226H1115Z"/>
+<path d="M747 232H785M1083 232H1121" stroke-width="1" opacity=".65"/>
+<path d="M808 107H1060M808 107V128M892 107V128M976 107V128M1060 107V128M803 122L808 128L813 122M887 122L892 128L897 122M971 122L976 128L981 122M1055 122L1060 128L1065 122" stroke-width="1.25" opacity=".85"/>
+</g>
+<g fill="#B5CEE8"><circle cx="766" cy="205" r="3"/><circle cx="808" cy="139" r="3"/><circle cx="850" cy="205" r="3"/><circle cx="892" cy="139" r="3"/><circle cx="934" cy="205" r="3"/><circle cx="976" cy="139" r="3"/><circle cx="1018" cy="205" r="3"/><circle cx="1060" cy="139" r="3"/><circle cx="1102" cy="205" r="3"/></g>
+<path d="M766 257V266M766 261H1102M1102 257V266" fill="none" stroke="#71819F" stroke-width="1" opacity=".7"/>
+<text x="934" y="287" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.6" fill="#9BA9C2">STRUCTURAL SCHEMATIC</text>
+</svg>
