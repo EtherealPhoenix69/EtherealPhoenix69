@@ -4,7 +4,7 @@
 
 ### From equations to algorithms. From algorithms to engineering tools.
 
-**M.Sc. in Structural Engineering** · Engineering software · Numerical modeling
+**M.Sc. in Structural Engineering · Scientific Computing · Engineering Software**
 
 [Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
@@ -14,55 +14,100 @@
 
 ## 01 / About me
 
-I'm Mohammad Reza, a structural engineer interested in the intersection of **engineering mechanics, scientific computing and software development**.
+I'm Mohammad Reza, a structural engineer with an M.Sc. from the University of Guilan, working at the intersection of **engineering mechanics, numerical modeling, optimization and software development**.
 
-I enjoy turning engineering equations and real-world workflows into practical, reproducible computational tools.
+My work connects nonlinear structural dynamics and computational research with practical desktop applications for engineering and construction.
 
 ```python
 phoenix = {
     "discipline": "Structural engineering",
     "research": ["Hysteresis", "Structural dynamics", "Parameter identification"],
-    "building": "IranSmartBIM",
-    "tools": ["MATLAB", "Python", "AutoCAD"],
-    "mission": "Make engineering workflows more intelligent.",
+    "development": ["Engineering software", "Scientific computing", "BIM"],
+    "tools": ["MATLAB", "Python", "Numba", "PySide6", "SQLite"],
+    "mission": "Build reliable, reproducible engineering tools.",
 }
 ```
 
-## 02 / Featured project
+## 02 / Engineering software
 
 ### [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
 
-> Modular BIM and construction-office engineering platform for Iranian workflows.
+![Open source](https://img.shields.io/badge/license-MIT-181717?style=flat-square) ![Release candidate](https://img.shields.io/badge/status-release_candidate-181717?style=flat-square)
 
-| Area | Focus |
+Modular BIM and construction-office engineering platform focused on Iranian workflows.
+
+- Quantity takeoff, cost estimation and price books
+- Multi-project management, contracts, statements and cost control
+- Drawing quantity previews, backup and restore, and Excel/PDF reporting
+- Python, PySide6, SQLite and automated testing
+
+**Current public milestone:** Office Professional v1.0.0-rc.1.
+
+[Source code](https://github.com/EtherealPhoenix69/IranSmartBIM/tree/master/office) · [Release candidate notes and limitations](https://github.com/EtherealPhoenix69/IranSmartBIM/blob/master/office/docs/release_candidate.md)
+
+### Hysteresis Studio
+
+![Status](https://img.shields.io/badge/status-in_development-181717?style=flat-square)
+
+Offline-first scientific desktop software for hysteretic model identification, parameter optimization and research reporting.
+
+- Numerical simulation and calibration of hysteretic models
+- Configurable optimization methods, model and algorithm builders
+- Experimental workflows, convergence plots and validation diagnostics
+- Local project management, bilingual interface and research reporting
+- Python/Numba numerical computation and desktop application development
+
+Currently under private development; public downloads are not yet available.
+
+## 03 / Computational research
+
+### Bouc–Wen hysteresis and parameter identification
+
+My master's research focuses on identifying parameters of nonlinear hysteretic models using optimization methods.
+
+| Research area | Focus |
 | :--- | :--- |
-| Engineering office | Quantity takeoff, cost estimation and price books |
-| Project controls | Contracts, statements, cost control and reporting |
-| Application | Python, PySide6 and SQLite desktop software |
-| Development | Release candidates, verification and reproducible workflows |
+| Nonlinear dynamics | Bouc–Wen models and hysteretic response |
+| Numerical integration | Euler and Runge–Kutta (RK4) methods; time-step refinement |
+| Optimization | IDO, differential evolution (DE), particle swarm optimization (PSO) |
+| Model assessment | Error metrics, sensitivity, identifiability and held-out evaluation |
+| Reproducibility | MATLAB implementations, independent Python checks and documented experiments |
 
-[Browse source](https://github.com/EtherealPhoenix69/IranSmartBIM/tree/master/office) · [Release candidate notes](https://github.com/EtherealPhoenix69/IranSmartBIM/blob/master/office/docs/release_candidate.md)
+**Research direction:** reliable parameter estimation, numerical verification and reproducible comparisons between optimization methods.
 
-## 03 / Research & interests
+The research implementations and manuscripts are in preparation. Experimental validation and publication claims remain subject to further review.
 
-- **Nonlinear structural dynamics:** Bouc–Wen hysteresis and numerical simulation.
-- **Parameter identification:** optimization-based calibration and validation of numerical models.
-- **Engineering automation:** translating structural and construction workflows into software.
-- **Learning:** structural design, BIM integration and scientific programming.
+## 04 / Technical toolbox
 
-## 04 / Toolbox
+<div align="center">
 
-| Scientific computing | Software development | Engineering |
+![MATLAB](https://img.shields.io/badge/MATLAB-181717?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-181717?style=for-the-badge&logo=numpy&logoColor=white)
+![Numba](https://img.shields.io/badge/Numba-181717?style=for-the-badge)
+![Qt](https://img.shields.io/badge/PySide6-181717?style=for-the-badge&logo=qt&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-181717?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-181717?style=for-the-badge)
+
+</div>
+
+| Scientific computing | Software development | Structural engineering |
 | :--- | :--- | :--- |
-| MATLAB | Python · Git | AutoCAD |
-| NumPy · numerical methods | PySide6 · SQLite | Structural analysis |
-| Model calibration | Desktop applications | ETABS (learning) |
+| MATLAB · Python | PySide6 · SQLite | Structural analysis |
+| NumPy · Numba | Git · GitHub Actions | AutoCAD |
+| Numerical methods · Optimization | Testing · Desktop applications | ETABS (learning) |
 
-## 05 / What's next?
+## 05 / Current focus
 
-- Improve the reliability and usability of IranSmartBIM.
-- Develop reproducible research workflows for hysteretic models.
-- Build practical computational tools for structural engineers.
+- Improve the reliability, usability and release readiness of engineering software.
+- Develop reproducible MATLAB research workflows with independent numerical checks.
+- Prepare research manuscripts on hysteresis and parameter identification.
+- Build practical computational tools and contribute to open-source engineering.
+
+## 06 / Collaboration
+
+I'm interested in collaboration on computational mechanics, engineering automation, scientific software and reproducible research. Explore my public repositories for available code and contribution opportunities.
 
 ---
 
