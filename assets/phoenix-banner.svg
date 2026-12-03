@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
 <title id="title">EtherealPhoenix — Structural engineering meets code</title>
-<desc id="desc">Dark charcoal and orange engineering banner with a phoenix, structural frame, hysteresis curve and monochrome Libra and Venus emblems.</desc>
+<desc id="desc">Dark charcoal and orange engineering banner with an angular orbital phoenix emblem, structural frame, hysteresis curve and monochrome Libra and Venus emblems.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11100f"/><stop offset="1" stop-color="#241711"/></linearGradient>
 <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#fb923c"/><stop offset="1" stop-color="#f97316"/></linearGradient>
@@ -23,8 +23,19 @@
 <text x="50" y="252" font-size="13" letter-spacing="1.1" fill="#c4a895">MECHANICS × MATHEMATICS × CODE</text>
 </g>
 <g transform="translate(630 28)" fill="none">
-<path d="M165 5C151 40 170 57 190 66C163 58 134 39 114 23C118 68 143 84 164 93C127 87 90 62 57 44C68 96 107 124 146 132L118 145L163 140L180 171L197 140L242 145L214 132C253 124 292 96 303 44C270 62 233 87 196 93C217 84 242 68 246 23C226 39 197 58 190 66C199 46 192 22 165 5Z" fill="url(#accent)" opacity=".93"/>
-<path d="M180 110L166 90L180 99L194 90Z" fill="#11100f"/>
+<g transform="translate(103 -8) scale(.77)"><g fill="none" stroke="#fb923c" stroke-width="1.5" opacity=".45">
+<circle cx="100" cy="100" r="87" stroke-dasharray="110 12 32 12 110 12 32 12"/>
+<path d="M100 8v9M100 183v9M8 100h9M183 100h9"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M22 44L66 66L88 91L70 88L41 70L56 102L89 119L63 112L77 137L100 149L123 137L137 112L111 119L144 102L159 70L130 88L112 91L134 66L178 44L163 94L145 126L100 173L55 126L37 94Z" fill="#c2410c"/>
+<path d="M22 44L66 66L88 91L70 88L41 70L56 102L89 119L55 108L37 94Z" fill="#fb923c"/>
+<path d="M178 44L134 66L112 91L130 88L159 70L144 102L111 119L145 108L163 94Z" fill="#fb923c"/>
+<path d="M100 29C89 49 84 60 93 77L100 85L110 70L125 65L113 57C112 46 107 36 100 29Z" fill="#fdba74"/>
+<path d="M100 83L84 101L100 149L116 101Z" fill="#f97316"/>
+<path d="M100 110L92 130L100 149L108 130Z" fill="#fff7ed"/>
+<path d="M77 137L100 173L123 137L100 149Z" fill="#ea580c"/>
+</g></g>
 <g transform="translate(15 162)" stroke="#80604b" stroke-width="1.2">
 <path d="M8 79H315M20 79V0H130V79M20 26H130M20 52H130M75 0V79M20 26L75 0M75 26L130 0M20 52L75 26M75 52L130 26M20 79L75 52M75 79L130 52"/>
 <path d="M167 39H313M240 4V77" stroke-dasharray="3 4"/>
