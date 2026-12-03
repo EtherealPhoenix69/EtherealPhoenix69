@@ -115,7 +115,7 @@ I'm interested in collaboration on computational mechanics, engineering automati
 
 `MECHANICS × MATHEMATICS × CODE`
 
-**♎ Libra · ♀ Venus**
+**♎︎ Libra · ♀︎ Venus**
 
 **Every model is an approximation. Every iteration is an opportunity to improve it.**
 
