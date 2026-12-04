@@ -4,7 +4,7 @@
 
 **Structural mechanics · Scientific computing · Engineering software**
 
-[Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [Project BIM Management System](https://github.com/EtherealPhoenix69/Project-BIM-Management-System)
+[Personal Website](https://mryahyapour.wordpress.com/) · [Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [Project BIM Management System](https://github.com/EtherealPhoenix69/Project-BIM-Management-System)
 
 </div>
 
