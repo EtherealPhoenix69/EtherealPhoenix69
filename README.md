@@ -4,7 +4,7 @@
 
 **Structural mechanics · Scientific computing · Engineering software**
 
-[Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
+[Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [Project BIM Management System](https://github.com/EtherealPhoenix69/Project-BIM-Management-System)
 
 </div>
 
@@ -28,20 +28,20 @@ phoenix = {
 
 ## 02 / Engineering software
 
-### [IranSmartBIM](https://github.com/EtherealPhoenix69/IranSmartBIM)
+### [Project BIM Management System](https://github.com/EtherealPhoenix69/Project-BIM-Management-System)
 
 ![MIT license](./assets/badge-mit.svg) ![Release candidate](./assets/badge-rc.svg)
 
-Modular BIM and construction-office engineering platform focused on Iranian workflows.
+An open-source engineering platform for BIM, quantity takeoff, cost estimation, contract administration, and construction project management, with an initial focus on Iranian workflows.
 
 - Quantity takeoff, cost estimation and price books
 - Multi-project management, contracts, statements and cost control
 - Drawing quantity previews, backup and restore, and Excel/PDF reporting
 - Python, PySide6, SQLite and automated testing
 
-**Current public milestone:** Office Professional v1.0.0-rc.1.
+**Current public milestone:** v1.0.0-rc.1 — automated tests and Windows installer validation passed; real-project acceptance remains pending.
 
-[Source code](https://github.com/EtherealPhoenix69/IranSmartBIM/tree/master/office) · [Release candidate notes and limitations](https://github.com/EtherealPhoenix69/IranSmartBIM/blob/master/office/docs/release_candidate.md)
+[Source code](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/tree/master/office) · [Release candidate notes and limitations](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/blob/master/office/docs/release_candidate.md) · [Community discussions](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/discussions) · [Report an issue](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/issues)
 
 ### Hysteresis Studio
 
