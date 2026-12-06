@@ -113,7 +113,7 @@ Research interests include Bouc–Wen hysteresis, structural response, inverse i
 
 [Native GitHub achievements and contribution calendar](https://github.com/EtherealPhoenix69)
 
-Contribution snake, Pac-Man, 3D calendar and programming-time instrumentation require additional workflow setup or account connection. No invented measurements are displayed.
+Contribution snake, Pac-Man, 3D calendar and programming-time instrumentation require additional workflow setup or account connection. [Daily public repository telemetry](./archive/daily-transmission.md) is maintained separately. No invented measurements are displayed.
 
 </details>
 
@@ -124,7 +124,7 @@ Contribution snake, Pac-Man, 3D calendar and programming-time instrumentation re
 > NOTE: The observer is reading this.  
 > STATUS: Continue pretending nothing happened.
 
-[Classified entity archive and first encoded puzzle](./archive/entity-000.md)
+[Daily transmission and public repository telemetry](./archive/daily-transmission.md) · [Classified entity archive and first encoded puzzle](./archive/entity-000.md)
 
 <!-- The observer is part of the experiment. Decode the message in the archive. -->
 
