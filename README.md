@@ -1,113 +1,159 @@
 <div align="center">
 
-<img src="./assets/engineering-header.svg" alt="EtherealPhoenix — structural mechanics, computation and research" width="100%"/>
+<img src="./assets/anomaly-metamorphosis.svg" width="100%" alt="Ethereal Phoenix — The Unresolved Paradox; animated cosmic emblem"/>
 
-**Structural mechanics · Scientific computing · Engineering software**
+**Reality has encountered an unexpected exception.**
 
-[Personal Website](https://mryahyapour.wordpress.com/) · [Explore my repositories](https://github.com/EtherealPhoenix69?tab=repositories) · [Project BIM Management System](https://github.com/EtherealPhoenix69/Project-BIM-Management-System)
+Structural engineering · Scientific computing · Unreasonable curiosity
+
+[Experiments](#03--classified-experiments) · [Telemetry](#06--system-telemetry) · [Archive](./archive/entity-000.md) · [External signals](#09--external-signals)
 
 </div>
 
 ---
 
-## 01 / Overview
+## 01 // Entity record
 
-Exploring **engineering mechanics, numerical modeling, optimization and software development**.
-
-The focus is on turning nonlinear dynamics and computational research into practical engineering tools.
-
-```python
-phoenix = {
-    "discipline": "Structural engineering",
-    "research": ["Hysteresis", "Structural dynamics", "Parameter identification"],
-    "development": ["Engineering software", "Scientific computing", "BIM"],
-    "tools": ["MATLAB", "Python", "Numba", "PySide6", "SQLite"],
-    "mission": "Build reliable, reproducible engineering tools.",
-}
+```text
+DESIGNATION    ETHEREAL PHOENIX
+CLASSIFICATION UNRESOLVED PARADOX
+DISCIPLINE     STRUCTURAL ENGINEERING
+EDUCATION      M.Sc. — Structural Engineering
+ALIGNMENT      CHAOTIC CURIOUS
+STATUS         OBSERVING
 ```
 
-## 02 / Engineering software
+I study systems that refuse to behave linearly, build tools to make complicated things slightly less complicated, and periodically question whether the universe has documentation.
 
-### [Project BIM Management System](https://github.com/EtherealPhoenix69/Project-BIM-Management-System)
+Observer. Architect. Glitch. Wanderer. Scientist. Unknown.
 
-![MIT license](./assets/badge-mit.svg) ![Release candidate](./assets/badge-rc.svg)
+> The more I understand, the more elaborate my ignorance becomes.
 
-An open-source engineering platform for BIM, quantity takeoff, cost estimation, contract administration, and construction project management, with an initial focus on Iranian workflows.
+## 02 // Observation chamber
 
-- Quantity takeoff, cost estimation and price books
-- Multi-project management, contracts, statements and cost control
-- Drawing quantity previews, backup and restore, and Excel/PDF reporting
-- Python, PySide6, SQLite and automated testing
+<img src="./assets/anomaly-lab.svg" width="100%" alt="Animated mathematical waveform and schematic exaggerated beam deformation"/>
 
-**Current public milestone:** v1.0.0-rc.1 — automated tests and Windows installer validation passed; real-project acceptance remains pending.
+Illustrative visualization, not a validated engineering simulation.
 
-[Source code](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/tree/master/office) · [Release candidate notes and limitations](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/blob/master/office/docs/release_candidate.md) · [Community discussions](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/discussions) · [Report an issue](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/issues)
+My work intersects structural mechanics, numerical modeling, nonlinear dynamics, optimization and desktop software. The aim is reliable engineering computation, not merely impressive-looking graphs.
 
-### Hysteresis Studio
-
-![In development](./assets/badge-development.svg)
-
-Offline-first scientific desktop software for hysteretic model identification, parameter optimization and research reporting.
-
-- Numerical simulation and calibration of hysteretic models
-- Configurable optimization methods, model and algorithm builders
-- Experimental workflows, convergence plots and validation diagnostics
-- Local project management, bilingual interface and research reporting
-- Python/Numba numerical computation and desktop application development
-
-Currently under private development; public downloads are not yet available.
-
-## 03 / Computational research
-
-### Bouc–Wen hysteresis and parameter identification
-
-Research explores parameter identification in nonlinear hysteretic models using optimization methods.
-
-| Research area | Focus |
+| Investigation | Domain |
 | :--- | :--- |
-| Nonlinear dynamics | Bouc–Wen models and hysteretic response |
-| Numerical integration | Euler and Runge–Kutta (RK4) methods; time-step refinement |
-| Optimization | IDO, differential evolution (DE), particle swarm optimization (PSO) |
-| Model assessment | Error metrics, sensitivity, identifiability and held-out evaluation |
-| Reproducibility | MATLAB implementations, independent Python checks and documented experiments |
+| Nonlinear systems | Hysteresis and structural dynamics |
+| Inverse problems | Parameter identification and optimization |
+| Numerical methods | Integration, refinement and verification |
+| Computational tools | Engineering automation, BIM and scientific software |
+| Reproducibility | Independent checks, documented limitations and testing |
 
-**Research direction:** reliable parameter estimation, numerical verification and reproducible comparisons between optimization methods.
+## 03 // Classified experiments
 
-The research implementations and manuscripts are in preparation. Experimental validation and publication claims remain subject to further review.
+The following are public repositories. Release and validation statements describe documented milestones, not professional certification.
 
-## 04 / Technical toolbox
+### EXPERIMENT_001 // [Project BIM Management System](https://github.com/EtherealPhoenix69/Project-BIM-Management-System)
+
+**Objective:** Reduce entropy in construction-office workflows.
+
+**Documented milestone:** v1.0.0-rc.1.
+
+Quantity takeoff, cost estimation, price books, contracts, statements, cost control, drawing previews and reporting. Python, PySide6 and SQLite. Real-project acceptance remains pending.
+
+[Source](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/tree/master/office) · [Verification and limitations](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/blob/master/office/docs/release_candidate.md) · [Discussions](https://github.com/EtherealPhoenix69/Project-BIM-Management-System/discussions)
+
+### EXPERIMENT_002 // [Engineering Calculator](https://github.com/EtherealPhoenix69/Engineering-Calculator)
+
+**Objective:** Make everyday structural calculations accessible offline.
+
+**Documented milestone:** v1.0.0.
+
+Browser-based, bilingual educational calculator for section properties, axial deformation, simply supported beams, arithmetic and unit conversion. No installation or external libraries required. Independent verification is required before engineering use.
+
+[Source and validation examples](https://github.com/EtherealPhoenix69/Engineering-Calculator) · [Issues](https://github.com/EtherealPhoenix69/Engineering-Calculator/issues)
+
+## 04 // Research spectrum
+
+Research interests include Bouc–Wen hysteresis, structural response, inverse identification, nonlinear numerical integration, differential evolution, particle swarm optimization and reproducible comparisons. Research remains subject to verification and peer review; no unpublished datasets, private repository links or publication claims are disclosed here.
+
+## 05 // Technical apparatus
+
+| Scientific computing | Software | Engineering |
+| :--- | :--- | :--- |
+| MATLAB · Python | PySide6 · SQLite | Structural analysis |
+| NumPy · Numba | Git · testing | AutoCAD |
+| Numerical methods | HTML · JavaScript | ETABS (learning) |
+
+## 06 // System telemetry
+
+*Actual public GitHub activity. External dashboards may temporarily be unavailable; language distribution is not a measure of expertise.*
+
+[Live GitHub activity and achievements](https://github.com/EtherealPhoenix69) · [Public repository inventory](https://github.com/EtherealPhoenix69?tab=repositories)
+
+<details open>
+<summary>Public statistics and language distribution</summary>
 
 <div align="center">
 
-![MATLAB](./assets/badge-matlab.svg) ![Python](./assets/badge-python.svg) ![NumPy](./assets/badge-numpy.svg) ![Numba](./assets/badge-numba.svg)
-
-![PySide6](./assets/badge-pyside6.svg) ![SQLite](./assets/badge-sqlite.svg) ![Git](./assets/badge-git.svg) ![AutoCAD](./assets/badge-autocad.svg)
+<img src="https://github-readme-stats.vercel.app/api?username=EtherealPhoenix69&show_icons=true&theme=transparent&hide_border=true&count_private=false" alt="GitHub statistics, external service" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EtherealPhoenix69&layout=compact&theme=transparent&hide_border=true" alt="Public repository language distribution, external service" />
 
 </div>
 
-| Scientific computing | Software development | Structural engineering |
-| :--- | :--- | :--- |
-| MATLAB · Python | PySide6 · SQLite | Structural analysis |
-| NumPy · Numba | Git · GitHub Actions | AutoCAD |
-| Numerical methods · Optimization | Testing · Desktop applications | ETABS (learning) |
+</details>
 
-## 05 / Current focus
+<details>
+<summary>Activity graph and contribution streak</summary>
 
-- Improve the reliability, usability and release readiness of engineering software.
-- Develop reproducible MATLAB research workflows with independent numerical checks.
-- Prepare research manuscripts on hysteresis and parameter identification.
-- Build practical computational tools and contribute to open-source engineering.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=EtherealPhoenix69&theme=github-dark&hide_border=true" alt="GitHub activity graph, external service" width="100%"/>
 
-## 06 / Collaboration
+<img src="https://streak-stats.demolab.com?user=EtherealPhoenix69&theme=dark&hide_border=true" alt="Contribution streak, external service"/>
 
-Collaborations on computational mechanics, engineering automation and reproducible research are welcome. Use the public repositories to discuss code, report issues or propose improvements.
+</details>
+
+<details>
+<summary>Achievements, contribution animations and programming time</summary>
+
+[Native GitHub achievements and contribution calendar](https://github.com/EtherealPhoenix69)
+
+Contribution snake, Pac-Man, 3D calendar and programming-time instrumentation require additional workflow setup or account connection. No invented measurements are displayed.
+
+</details>
+
+## 07 // Transmission chamber
+
+> SYSTEM: Intelligent life detected.  
+> ERROR: False positive.  
+> NOTE: The observer is reading this.  
+> STATUS: Continue pretending nothing happened.
+
+[Classified entity archive and first encoded puzzle](./archive/entity-000.md)
+
+<!-- The observer is part of the experiment. Decode the message in the archive. -->
+
+### Field notes
+
+- **Cosmology:** Looking far away is looking into the past.
+- **Mathematics:** Simple rules can generate remarkably complex behavior.
+- **Philosophy:** Certainty is an ambitious hypothesis.
+- **Engineering:** The universe has no undo button; simulations do.
+- **Humor:** Overengineering is just curiosity wearing a hard hat.
+
+Scientific statements are distinguished from fictional lore and absurd observations.
+
+## 08 // Unclassified interests
+
+Cosmology · Quantum mechanics · Mathematics and chaos theory · Philosophy and existentialism · Artificial intelligence · Science fiction · History and mythology · Gaming and fictional worlds · Literature and cinema · Art and digital aesthetics · Dark humor · Consciousness
+
+## 09 // External signals
+
+[Engineer in Wonderland](https://mryahyapour.wordpress.com/) · [Instagram](https://www.instagram.com/etherealphoenix69/) · [Reddit](https://www.reddit.com/user/EtherealPhoenix69/)
+
+Open Collective and Steam links will be added only once their account URLs are confirmed.
 
 ---
 
 <div align="center">
 
-<img src="./assets/engineering-footer.svg" alt="Mechanics × Mathematics × Code — Ethereal Phoenix" width="100%"/>
+**END OF RECORD // OBSERVATION CONTINUES**
 
-[![GitHub](./assets/badge-github.svg)](https://github.com/EtherealPhoenix69) [![Instagram](./assets/badge-instagram.svg)](https://www.instagram.com/etherealphoenix69/) [![Reddit](./assets/badge-reddit.svg)](https://www.reddit.com/user/EtherealPhoenix69/)
+*All fictional logs are fictional. All engineering claims require evidence.*
 
 </div>
