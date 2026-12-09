@@ -1,20 +1,20 @@
-# Daily transmission // 2026-12-08 UTC
+# Daily transmission // 2026-12-09 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** A gravitational wave is a propagating disturbance in spacetime. [Source](https://science.nasa.gov/universe/gravitational-waves/)
+**Science (curated, rotating fact):** The Moon's phases reflect changing viewing geometry, not Earth's shadow. [Source](https://science.nasa.gov/moon/moon-phases/)
 
-**Philosophy (original):** The observer is also a system.
+**Philosophy (original):** The map is useful precisely because it is not the territory.
 
 **Absurdity (fiction):** The documentation was found in a parallel universe.
 
-**Anomaly report and lore (fiction):** The observer received a signal from its own future.
+**Anomaly report and lore (fiction):** The architect discovered a staircase that descended into itself.
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1963: Pan Am Flight 214, a Boeing 707, is struck by lightning and crashes near Elkton, Maryland, killing all 81 people on board. ([source](https://en.wikipedia.org/wiki/December_8))
+**On this day:** 1935: Student protests occur in Beijing's Tiananmen Square, and are subsequently dispersed by government authorities. ([source](https://en.wikipedia.org/wiki/December_9))
 
-**Hidden signal:** Decode the ASCII hexadecimal `45 4e 54 52 4f 50 59`.
+**Hidden signal:** Decode the ASCII hexadecimal `55 4e 4b 4e 4f 57 4e`.
 
 ## Public repository telemetry
 
