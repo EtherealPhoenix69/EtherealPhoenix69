@@ -1,20 +1,20 @@
-# Daily transmission // 2026-12-09 UTC
+# Daily transmission // 2026-12-10 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** The Moon's phases reflect changing viewing geometry, not Earth's shadow. [Source](https://science.nasa.gov/moon/moon-phases/)
+**Science (curated, rotating fact):** Light takes time to travel, so distant astronomical objects are observed in their past. [Source](https://science.nasa.gov/universe/)
 
-**Philosophy (original):** The map is useful precisely because it is not the territory.
+**Philosophy (original):** Certainty is a hypothesis, not a destination.
 
-**Absurdity (fiction):** The documentation was found in a parallel universe.
+**Absurdity (fiction):** Optimized the problem. Forgot the objective.
 
 **Anomaly report and lore (fiction):** The architect discovered a staircase that descended into itself.
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1935: Student protests occur in Beijing's Tiananmen Square, and are subsequently dispersed by government authorities. ([source](https://en.wikipedia.org/wiki/December_9))
+**On this day:** 1909: Selma Lagerlöf becomes the first female writer to receive the Nobel Prize in Literature. ([source](https://en.wikipedia.org/wiki/December_10))
 
-**Hidden signal:** Decode the ASCII hexadecimal `55 4e 4b 4e 4f 57 4e`.
+**Hidden signal:** Decode the ASCII hexadecimal `4f 42 53 45 52 56 45`.
 
 ## Public repository telemetry
 
