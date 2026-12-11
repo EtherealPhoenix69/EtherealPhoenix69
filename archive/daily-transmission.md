@@ -1,10 +1,10 @@
-# Daily transmission // 2026-12-10 UTC
+# Daily transmission // 2026-12-11 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** Light takes time to travel, so distant astronomical objects are observed in their past. [Source](https://science.nasa.gov/universe/)
+**Science (curated, rotating fact):** A nonlinear system need not be chaotic; chaos is one possible form of behavior. [Source](https://www.scholarpedia.org/article/Chaos)
 
-**Philosophy (original):** Certainty is a hypothesis, not a destination.
+**Philosophy (original):** A model is a question we ask reality.
 
 **Absurdity (fiction):** Optimized the problem. Forgot the objective.
 
@@ -12,9 +12,9 @@
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1909: Selma Lagerlöf becomes the first female writer to receive the Nobel Prize in Literature. ([source](https://en.wikipedia.org/wiki/December_10))
+**On this day:** 1998: Thai Airways Flight 261 crashes near Surat Thani Airport, killing 101. The pilot flying the Airbus A310-200 is thought to have suffered spatial disorientation. ([source](https://en.wikipedia.org/wiki/December_11))
 
-**Hidden signal:** Decode the ASCII hexadecimal `4f 42 53 45 52 56 45`.
+**Hidden signal:** Decode the ASCII hexadecimal `50 41 52 41 44 4f 58`.
 
 ## Public repository telemetry
 
