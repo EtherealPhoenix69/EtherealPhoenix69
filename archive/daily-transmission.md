@@ -1,20 +1,20 @@
-# Daily transmission // 2026-12-11 UTC
+# Daily transmission // 2026-12-12 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** A nonlinear system need not be chaotic; chaos is one possible form of behavior. [Source](https://www.scholarpedia.org/article/Chaos)
+**Science (curated, rotating fact):** A gravitational wave is a propagating disturbance in spacetime. [Source](https://science.nasa.gov/universe/gravitational-waves/)
 
-**Philosophy (original):** A model is a question we ask reality.
+**Philosophy (original):** The observer is also a system.
 
-**Absurdity (fiction):** Optimized the problem. Forgot the objective.
+**Absurdity (fiction):** Reality failed its unit tests. Again.
 
-**Anomaly report and lore (fiction):** The architect discovered a staircase that descended into itself.
+**Anomaly report and lore (fiction):** The glitch requested a peer review.
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1998: Thai Airways Flight 261 crashes near Surat Thani Airport, killing 101. The pilot flying the Airbus A310-200 is thought to have suffered spatial disorientation. ([source](https://en.wikipedia.org/wiki/December_11))
+**On this day:** 1937: Second Sino-Japanese War: USS Panay incident: Japanese aircraft bomb and sink U.S. gunboat USS Panay on the Yangtze river in China. ([source](https://en.wikipedia.org/wiki/December_12))
 
-**Hidden signal:** Decode the ASCII hexadecimal `50 41 52 41 44 4f 58`.
+**Hidden signal:** Decode the ASCII hexadecimal `45 4e 54 52 4f 50 59`.
 
 ## Public repository telemetry
 
