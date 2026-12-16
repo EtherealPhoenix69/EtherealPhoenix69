@@ -1,20 +1,20 @@
-# Daily transmission // 2026-12-14 UTC
+# Daily transmission // 2026-12-16 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** Light takes time to travel, so distant astronomical objects are observed in their past. [Source](https://science.nasa.gov/universe/)
+**Science (curated, rotating fact):** A gravitational wave is a propagating disturbance in spacetime. [Source](https://science.nasa.gov/universe/gravitational-waves/)
 
-**Philosophy (original):** Certainty is a hypothesis, not a destination.
+**Philosophy (original):** The observer is also a system.
 
-**Absurdity (fiction):** The experiment was reproducible. Unfortunately.
+**Absurdity (fiction):** The documentation was found in a parallel universe.
 
-**Anomaly report and lore (fiction):** The glitch requested a peer review.
+**Anomaly report and lore (fiction):** The wanderer found a map with no origin.
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1907: The Thomas W. Lawson, the largest ever ship without a heat engine, runs aground and founders near the Hellweather's Reef within the Isles of Scilly in a gale. The pilot and 15 seamen die. ([source](https://en.wikipedia.org/wiki/December_14))
+**On this day:** 1972: The Constitution of the People's Republic of Bangladesh is enacted. ([source](https://en.wikipedia.org/wiki/December_16))
 
-**Hidden signal:** Decode the ASCII hexadecimal `4f 42 53 45 52 56 45`.
+**Hidden signal:** Decode the ASCII hexadecimal `45 4e 54 52 4f 50 59`.
 
 ## Public repository telemetry
 
