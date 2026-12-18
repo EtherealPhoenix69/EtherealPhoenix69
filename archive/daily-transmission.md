@@ -1,20 +1,20 @@
-# Daily transmission // 2026-12-17 UTC
+# Daily transmission // 2026-12-18 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** The Moon's phases reflect changing viewing geometry, not Earth's shadow. [Source](https://science.nasa.gov/moon/moon-phases/)
+**Science (curated, rotating fact):** Light takes time to travel, so distant astronomical objects are observed in their past. [Source](https://science.nasa.gov/universe/)
 
-**Philosophy (original):** The map is useful precisely because it is not the territory.
+**Philosophy (original):** Certainty is a hypothesis, not a destination.
 
-**Absurdity (fiction):** The documentation was found in a parallel universe.
+**Absurdity (fiction):** Optimized the problem. Forgot the objective.
 
-**Anomaly report and lore (fiction):** The wanderer found a map with no origin.
+**Anomaly report and lore (fiction):** The observer received a signal from its own future.
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1896: Pittsburgh, Pennsylvania's Schenley Park Casino, which was the first multi-purpose arena with the technology to create an artificial ice surface in North America, is destroyed in a fire. ([source](https://en.wikipedia.org/wiki/December_17))
+**On this day:** 1977: United Airlines Flight 2860 crashes near Kaysville, Utah, killing all three crew members on board. ([source](https://en.wikipedia.org/wiki/December_18))
 
-**Hidden signal:** Decode the ASCII hexadecimal `55 4e 4b 4e 4f 57 4e`.
+**Hidden signal:** Decode the ASCII hexadecimal `4f 42 53 45 52 56 45`.
 
 ## Public repository telemetry
 
