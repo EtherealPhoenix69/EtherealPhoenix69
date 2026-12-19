@@ -1,10 +1,10 @@
-# Daily transmission // 2026-12-18 UTC
+# Daily transmission // 2026-12-19 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** Light takes time to travel, so distant astronomical objects are observed in their past. [Source](https://science.nasa.gov/universe/)
+**Science (curated, rotating fact):** A nonlinear system need not be chaotic; chaos is one possible form of behavior. [Source](https://www.scholarpedia.org/article/Chaos)
 
-**Philosophy (original):** Certainty is a hypothesis, not a destination.
+**Philosophy (original):** A model is a question we ask reality.
 
 **Absurdity (fiction):** Optimized the problem. Forgot the objective.
 
@@ -12,9 +12,9 @@
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1977: United Airlines Flight 2860 crashes near Kaysville, Utah, killing all three crew members on board. ([source](https://en.wikipedia.org/wiki/December_18))
+**On this day:** 1998: President Bill Clinton is impeached by the United States House of Representatives, becoming the second president of the United States to be impeached. ([source](https://en.wikipedia.org/wiki/December_19))
 
-**Hidden signal:** Decode the ASCII hexadecimal `4f 42 53 45 52 56 45`.
+**Hidden signal:** Decode the ASCII hexadecimal `50 41 52 41 44 4f 58`.
 
 ## Public repository telemetry
 
