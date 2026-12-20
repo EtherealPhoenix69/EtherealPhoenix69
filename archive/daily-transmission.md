@@ -1,20 +1,20 @@
-# Daily transmission // 2026-12-19 UTC
+# Daily transmission // 2026-12-20 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** A nonlinear system need not be chaotic; chaos is one possible form of behavior. [Source](https://www.scholarpedia.org/article/Chaos)
+**Science (curated, rotating fact):** A gravitational wave is a propagating disturbance in spacetime. [Source](https://science.nasa.gov/universe/gravitational-waves/)
 
-**Philosophy (original):** A model is a question we ask reality.
+**Philosophy (original):** The observer is also a system.
 
-**Absurdity (fiction):** Optimized the problem. Forgot the objective.
+**Absurdity (fiction):** Reality failed its unit tests. Again.
 
 **Anomaly report and lore (fiction):** The observer received a signal from its own future.
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1998: President Bill Clinton is impeached by the United States House of Representatives, becoming the second president of the United States to be impeached. ([source](https://en.wikipedia.org/wiki/December_19))
+**On this day:** 1848: French presidential election: Having won the popular vote in a landslide, Louis Napoleon Bonaparte is inaugurated in the chamber of the National Assembly as the first (and only) president of the French Second Republic. ([source](https://en.wikipedia.org/wiki/December_20))
 
-**Hidden signal:** Decode the ASCII hexadecimal `50 41 52 41 44 4f 58`.
+**Hidden signal:** Decode the ASCII hexadecimal `45 4e 54 52 4f 50 59`.
 
 ## Public repository telemetry
 
