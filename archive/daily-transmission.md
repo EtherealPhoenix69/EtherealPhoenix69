@@ -1,20 +1,20 @@
-# Daily transmission // 2026-12-21 UTC
+# Daily transmission // 2026-12-22 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** The Moon's phases reflect changing viewing geometry, not Earth's shadow. [Source](https://science.nasa.gov/moon/moon-phases/)
+**Science (curated, rotating fact):** Light takes time to travel, so distant astronomical objects are observed in their past. [Source](https://science.nasa.gov/universe/)
 
-**Philosophy (original):** The map is useful precisely because it is not the territory.
+**Philosophy (original):** Certainty is a hypothesis, not a destination.
 
-**Absurdity (fiction):** Reality failed its unit tests. Again.
+**Absurdity (fiction):** The experiment was reproducible. Unfortunately.
 
 **Anomaly report and lore (fiction):** The architect discovered a staircase that descended into itself.
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1979: Lancaster House Agreement: An independence agreement for Rhodesia is signed in London by Lord Carrington, Sir Ian Gilmour, Robert Mugabe, Joshua Nkomo, Bishop Abel Muzorewa and S.C. Mundawarara. ([source](https://en.wikipedia.org/wiki/December_21))
+**On this day:** 1921: Opening of Visva-Bharati College, also known as Santiniketan College, now Visva Bharati University, India. ([source](https://en.wikipedia.org/wiki/December_22))
 
-**Hidden signal:** Decode the ASCII hexadecimal `55 4e 4b 4e 4f 57 4e`.
+**Hidden signal:** Decode the ASCII hexadecimal `4f 42 53 45 52 56 45`.
 
 ## Public repository telemetry
 
