@@ -1,10 +1,10 @@
-# Daily transmission // 2026-12-22 UTC
+# Daily transmission // 2026-12-23 UTC
 
 ![Generated mathematical artwork](../assets/daily-anomaly.svg)
 
-**Science (curated, rotating fact):** Light takes time to travel, so distant astronomical objects are observed in their past. [Source](https://science.nasa.gov/universe/)
+**Science (curated, rotating fact):** A nonlinear system need not be chaotic; chaos is one possible form of behavior. [Source](https://www.scholarpedia.org/article/Chaos)
 
-**Philosophy (original):** Certainty is a hypothesis, not a destination.
+**Philosophy (original):** A model is a question we ask reality.
 
 **Absurdity (fiction):** The experiment was reproducible. Unfortunately.
 
@@ -12,9 +12,9 @@
 
 **Cosmic imagery:** [NASA Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html) — live metadata unavailable.
 
-**On this day:** 1921: Opening of Visva-Bharati College, also known as Santiniketan College, now Visva Bharati University, India. ([source](https://en.wikipedia.org/wiki/December_22))
+**On this day:** 1948: Seven Japanese military and political leaders convicted of war crimes by the International Military Tribunal for the Far East are executed by Allied occupation authorities at Sugamo Prison in Tokyo, Japan. ([source](https://en.wikipedia.org/wiki/December_23))
 
-**Hidden signal:** Decode the ASCII hexadecimal `4f 42 53 45 52 56 45`.
+**Hidden signal:** Decode the ASCII hexadecimal `50 41 52 41 44 4f 58`.
 
 ## Public repository telemetry
 
